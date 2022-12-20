@@ -11,7 +11,7 @@ $ git config --global user.email your@email.com
 
 You can install this plugin from the Godot Asset Library (TODO) or you can use the manual process mentioned below.
 
-1. [Download the latest release](https://github.com/godotengine/godot-git-plugin/releases) (or [see below](#set-up-from-source) for installing from source).
+1. [Download the latest v3.x release](https://github.com/godotengine/godot-git-plugin/releases) (or [see below](#set-up-from-source) for installing from source).
 
 2. Windows users should ensure they have [the VC 2019 redistributable runtime](https://support.microsoft.com/en-gb/help/2977003/the-latest-supported-visual-c-downloads) installed.
 
