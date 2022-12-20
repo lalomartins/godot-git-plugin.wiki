@@ -91,8 +91,6 @@ _If you can't find this panel, try making your right sidebar wider. The default 
 
   After initializing the plugin, enter the remote login settings and hit Apply. You may want to ensure that your SSH public/private key files are having the appropriate permissions for this plugin to be able to load them in.
 
-  If you are using Github, HTTPS passwords will not work and they will need to be replaced with a Github PAT linked to your Github account. More information on creating a Github PAT is [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).
-
   Open the Commit tab and create a new remote with the SSH endpoint to your Git remote. It should look like the image below.
 
   ![](https://user-images.githubusercontent.com/31801364/149619184-47c3cbb7-d0ad-4276-b17b-33996e912581.png)
@@ -100,6 +98,16 @@ _If you can't find this panel, try making your right sidebar wider. The default 
   Note the `git@github.com:<organization>/<repository>.git` format in the remote URL.
 
   Now Godot should use your specified credentials while pushing new commits to this remote.
+</details>
+
+<details>
+  <summary>Can I use HTTPS remotes?</summary>
+
+  HTTPS remotes will work normally for read access (pull). Write access requires just a little additional work.
+
+  If you are using Github, HTTPS passwords will not work and they will need to be replaced with a Github PAT linked to your Github account. More information on creating a Github PAT is [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token). Simply paste your PAT in the password field.
+
+  Other providers should work as well, but the instructions vary depending on the software. GitLab uses PATs as well, so it should be similar. But to be sure, check the provider's documentation. On the plugin side, you'll want to enter either a password or a token on the password field.
 </details>
 
 # Set up from source
