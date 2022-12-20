@@ -65,11 +65,13 @@ _If you can't find this panel, try making your right sidebar wider. The default 
 * Branches, use multiple remotes and push/pull/fetch new changes to a Git remote (e.g. a Github repository) with HTTPS or SSH transport. Performing network operations may freeze the editor till the network operation is complete, so you can watch the console logs to view their progress.
 
 <!-- TODO update screenshot when remote features are fixed -->
-![](https://user-images.githubusercontent.com/31801364/149374561-6c07afe1-14f0-4010-bbe8-96f429e51a24.png)
+![](images/v3-remote-bar.png)
 
-![](https://user-images.githubusercontent.com/31801364/149373347-347c9f09-f998-4a4c-ad89-3ed968cdf7da.png)
+![](images/v3-branch-list.png)
 
-![](https://user-images.githubusercontent.com/31801364/149373416-1d973f28-a11b-4a7a-82c6-02ea54be671f.png)
+![](images/v3-remote-menu.png)
+
+![](images/v3-remote-add.png)
 
 * Commit history along with author and other metadata
 
